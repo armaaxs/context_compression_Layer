@@ -1,0 +1,43 @@
+System: You are a helpful assistant. Keep responses concise (2-4 sentences).
+
+---
+
+[Pinned Facts — remember these]
+- Priya thinks $3/month is too low (concern about price).
+- Adding social competition (friend streaks) can boost engagement, but should be optional and lightweight.
+- $3 per month is seen as a reasonable entry price for a solo‑founder beta that includes habit‑entry and hiking features.
+- Priya believes that $3 per month is too low for the service.
+- Privacy can be preserved by keeping habit data local by default and only syncing to the cloud when the user explicitly opts‑in.
+- Social competition features should be optional toggles that never expose anyone’s data without permission.
+- AI‑driven habit suggestions can be kept inexpensive by using lightweight, on‑device models (e.g., TensorFlow Lite or Core ML) instead of costly cloud APIs.
+- Starting with a simple rule‑based engine for the beta, then adding AI features later, lets you stay within a $3/month price point.
+- Privacy can be preserved by keeping habit data local by default and only sync
+- React Native lets you ship a single codebase
+
+---
+
+[Conversation Summary — compressed history]
+**User:** Arjun – a solo‑founder product designer  
+
+**Priya:** Suggested adding social competition features (e.g., friend‑streak or leaderboard) to increase user engagement.  
+
+**Assistant:** Recommended implementing an optional friend‑streak/leaderboard feature that users can enable or disable, leaving the core habit‑entry and hiking‑tracking functions unchanged. This lightweight social layer lets you test the concept before the March beta.  
+
+**User:** I'm worried about privacy
+
+---
+
+[Recent Exchange — verbatim]
+User: She also wants AI-based habit suggestions. That'd raise my costs significantly.
+Assistant: AI‑driven habit suggestions can be kept inexpensive by using lightweight, on‑device models (e.g., TensorFlow Lite or Core ML) instead of costly cloud APIs, and by limiting suggestions to a few key times or habits. Start with a simple rule‑based engine for the beta, then add AI features later as you validate demand and can scale costs. This lets you stay within a $3/month price point while still delivering the AI value Priya wants.
+User: Going back to tech stack — is there any strong reason NOT to use React Native for this?
+Assistant: There’s no strong reason to avoid React Native — it lets you ship a single codebase for iOS and Android at low cost and speeds up development, which aligns with your design expertise and solo‑founder constraints. The only possible downside is limited access to some native APIs, but Expo (the managed workflow) mitigates that for most features you need.
+User: What's the #1 mistake first-time app builders make? I want to avoid it.
+Assistant: The #1 mistake first‑time app builders make is trying to build a full‑featured product before confirming that users actually need it — over‑engineering and adding unnecessary features. This wastes time, inflates costs, and dilutes the core experience. Focus on a minimal, validated core (e.g., habit entry and hiking tracking) and iterate from there.
+User: Marketing strategy: should I launch on Product Hunt or build an audience first on Twitter?
+Assistant: Start by growing a modest, engaged audience on Twitter — share updates, gather feedback, and test your messaging. Once you have a handful of interested users, launch on Product Hunt to leverage that momentum and reach a broader audience.
+
+---
+
+User: Marketing strategy: should I launch on Product Hunt or build an audience first on Twitter?
+Assistant:

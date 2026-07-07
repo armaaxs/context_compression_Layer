@@ -1,0 +1,191 @@
+[20:39:12] ============================================================
+[20:39:12] CONTEXT MANAGEMENT DEMO — 20 TURNS
+[20:39:12] Model: nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free  |  max_raw_turns=4  |  max_context_tokens=3000
+[20:39:12] ============================================================
+[20:39:12] 
+──────────────────────────────────────────────────
+[20:39:12] TURN 1
+[20:39:12] User  > Hi! I'm starting a new project and could use some advice.
+[20:39:15] Model > Define clear, measurable goals and break them into small, manageable tasks. Create a simple timeline with milestones, then regularly review progress and adjust as needed. Stay flexible, keep communication open with any collaborators, and celebrate each completed step to maintain momentum.
+[20:39:17] [turn 1: raw=1, summary_tk=1, facts=0, my_tk=125, naive_tk=91, saved=-37.4%]
+[20:39:20] 
+──────────────────────────────────────────────────
+[20:39:20] TURN 2
+[20:39:20] User  > I'm building a mobile app for tracking daily habits. What's the most important feature I should focus on first?
+[20:39:23] Model > Prioritize a simple, intuitive habit‑entry screen that lets users quickly add, view, and mark habits as completed each day. This core tracking functionality forms the app’s foundation and will drive user engagement and retention.
+[20:39:30] [turn 2: raw=2, summary_tk=1, facts=3, my_tk=367, naive_tk=181, saved=-102.8%]
+[20:39:30]   📌  pinned facts: 3 stored
+[20:39:32] 
+──────────────────────────────────────────────────
+[20:39:32] TURN 3
+[20:39:32] User  > I think streaks are really motivating. I personally love hiking — should I add outdoor activity tracking too?
+[20:39:37] Model > Focus on building a solid, simple habit‑entry screen first, then you can add a dedicated “outdoor activity” habit (e.g., hiking) once the core tracking is stable. Including hiking as its own habit will let you benefit from streaks without compromising the app’s core functionality.
+[20:39:39] [turn 3: raw=3, summary_tk=1, facts=3, my_tk=469, naive_tk=283, saved=-65.7%]
+[20:39:39]   📌  pinned facts: 3 stored
+[20:39:42] 
+──────────────────────────────────────────────────
+[20:39:42] TURN 4
+[20:39:42] User  > I went hiking in Yosemite last month. The name 'TrailBlazer' came to me on the trail.
+[20:39:47] Model > That’s a great inspiration — ‘TrailBlazer’ captures the spirit of outdoor adventure. Consider using the name as your app’s brand and highlight hiking as a featured habit type once the core entry screen is solid.
+[20:39:53] [turn 4: raw=4, summary_tk=1, facts=7, my_tk=599, naive_tk=362, saved=-65.5%]
+[20:39:53]   📌  pinned facts: 7 stored
+[20:39:56] 
+──────────────────────────────────────────────────
+[20:39:56] TURN 5
+[20:39:56] User  > What about notifications — morning or evening? I'm a 5am riser so morning check-ins work best for me.
+[20:39:59] Model > Set a gentle morning notification around your wake‑up time (e.g., 5:15 am) to prompt the day’s habit entry. Keep the reminder optional per habit and let users adjust the exact time if needed. This respects your routine while still providing a timely reminder.
+[20:40:06] [turn 5: raw=4, summary_tk=77, facts=7, my_tk=693, naive_tk=456, saved=-52.0%]
+[20:40:06]   ⬆  summary active (77 tokens)
+[20:40:06]   📌  pinned facts: 7 stored
+[20:40:08] 
+──────────────────────────────────────────────────
+[20:40:08] TURN 6
+[20:40:08] User  > My name's Arjun, I'm a product designer in San Francisco. Bootstrapping this solo with no investors.
+[20:40:13] Model > Nice to meet you, Arjun! Since you’re solo and bootstrapping, start by building a minimal habit‑entry screen that you can prototype quickly and iterate from real user feedback. Leverage your design expertise to keep the UI simple and fast to develop, and choose a lightweight tech stack to preserve your resources.
+[20:40:27] [turn 6: raw=4, summary_tk=143, facts=10, my_tk=813, naive_tk=565, saved=-43.9%]
+[20:40:27]   ⬆  summary active (143 tokens)
+[20:40:27]   📌  pinned facts: 10 stored
+[20:40:29] 
+──────────────────────────────────────────────────
+[20:40:29] TURN 7
+[20:40:29] User  > Tech stack question: React Native vs Swift? Cost is a huge factor since I'm funding this myself.
+[20:40:38] Model > For a solo, bootstrapped project where budget is critical, React Native (especially with Expo) lets you build and maintain a single codebase for iOS and Android, keeping development costs low. Swift (native iOS) offers tighter platform integration and potentially better performance, but you’d need separate Android development or another costly cross‑platform tool, which raises expenses. If you can launch iOS first and add Android later, Swift may be viable, but React Native is generally the more economical choice for a solo designer.
+[20:40:47] [turn 7: raw=4, summary_tk=205, facts=10, my_tk=936, naive_tk=728, saved=-28.6%]
+[20:40:47]   ⬆  summary active (205 tokens)
+[20:40:47]   📌  pinned facts: 10 stored
+[20:40:49] 
+──────────────────────────────────────────────────
+[20:40:49] TURN 8
+[20:40:49] User  > I want to launch a beta by March. Does that timeline sound realistic for a solo founder?
+[20:40:53] Model > A March beta is realistic if you keep the scope narrow — focus first on a minimal habit‑entry screen and core tracking, then add the hiking feature once the basics are stable. Using React Native (Expo) will let you build for iOS and Android with a single codebase, keeping costs low and development fast. With your design expertise and disciplined 5 am routine, a weekly sprint cadence should get you to a functional beta on schedule.
+[20:41:11] [turn 8: raw=4, summary_tk=19, facts=11, my_tk=824, naive_tk=863, saved=4.5%]
+[20:41:11]   ⬆  summary active (19 tokens)
+[20:41:11]   📌  pinned facts: 11 stored
+[20:41:13] 
+──────────────────────────────────────────────────
+[20:41:13] TURN 9
+[20:41:13] User  > For monetization I'm thinking $3/month subscription. My friend Priya thinks that's too low.
+[20:41:18] Model > $3 /month is a reasonable entry price for a solo‑founder beta, especially if you’re just launching the habit‑entry and hiking features. Consider offering a short‑term trial or a modest “Pro” tier (e.g., $5‑7 /month) that adds extra analytics or custom workout plans to justify a higher price. Testing the $3 rate with early users and gathering feedback will let you confirm whether Priya’s concern is warranted before scaling.
+[20:41:27] [turn 9: raw=4, summary_tk=76, facts=11, my_tk=920, naive_tk=997, saved=7.7%]
+[20:41:27]   ⬆  summary active (76 tokens)
+[20:41:27]   📌  pinned facts: 11 stored
+[20:41:29] 
+──────────────────────────────────────────────────
+[20:41:29] TURN 10
+[20:41:29] User  > Priya also suggested adding social features — like competing with friends on streaks.
+[20:41:35] Model > Priya’s idea to add social competition can boost engagement, but start small. Implement an optional friend‑streak or leaderboard feature that users can enable or disable, keeping the core habit‑entry and hiking tracking unchanged. This lightweight social layer lets you test the concept without over‑engineering the app before your March beta.
+[20:41:48] [turn 10: raw=4, summary_tk=174, facts=11, my_tk=1014, naive_tk=1109, saved=8.6%]
+[20:41:48]   ⬆  summary active (174 tokens)
+[20:41:48]   📌  pinned facts: 11 stored
+[20:41:51] 
+──────────────────────────────────────────────────
+[20:41:51] TURN 11
+[20:41:51] User  > I'm worried about privacy though. Not everyone wants to share their habits publicly.
+[20:41:54] Model > Privacy can be preserved by keeping habit data local by default and only syncing it to the cloud when the user explicitly opts‑in; social competition features (e.g., friend streaks) should be optional toggles that never expose anyone’s data without permission. You can also store information securely with end‑to‑end encryption and provide a clear privacy policy so users feel confident that their habits remain private.
+[20:42:11] [turn 11: raw=4, summary_tk=207, facts=11, my_tk=1014, naive_tk=1240, saved=18.2%]
+[20:42:11]   ⬆  summary active (207 tokens)
+[20:42:11]   📌  pinned facts: 11 stored
+[20:42:14] 
+──────────────────────────────────────────────────
+[20:42:14] TURN 12
+[20:42:14] User  > She also wants AI-based habit suggestions. That'd raise my costs significantly.
+[20:42:19] Model > AI‑driven habit suggestions can be kept inexpensive by using lightweight, on‑device models (e.g., TensorFlow Lite or Core ML) instead of costly cloud APIs, and by limiting suggestions to a few key times or habits. Start with a simple rule‑based engine for the beta, then add AI features later as you validate demand and can scale costs. This lets you stay within a $3/month price point while still delivering the AI value Priya wants.
+[20:42:40] [turn 12: raw=4, summary_tk=283, facts=9, my_tk=1089, naive_tk=1373, saved=20.7%]
+[20:42:40]   ⬆  summary active (283 tokens)
+[20:42:40]   📌  pinned facts: 9 stored
+[20:42:42] 
+──────────────────────────────────────────────────
+[20:42:42] TURN 13
+[20:42:42] User  > Going back to tech stack — is there any strong reason NOT to use React Native for this?
+[20:42:47] Model > There’s no strong reason to avoid React Native — it lets you ship a single codebase for iOS and Android at low cost and speeds up development, which aligns with your design expertise and solo‑founder constraints. The only possible downside is limited access to some native APIs, but Expo (the managed workflow) mitigates that for most features you need.
+[20:43:03] [turn 13: raw=4, summary_tk=13, facts=9, my_tk=799, naive_tk=1488, saved=46.3%]
+[20:43:03]   ⬆  summary active (13 tokens)
+[20:43:03]   📌  pinned facts: 9 stored
+[20:43:06] 
+──────────────────────────────────────────────────
+[20:43:06] TURN 14
+[20:43:06] User  > What's the #1 mistake first-time app builders make? I want to avoid it.
+[20:43:10] Model > The #1 mistake first‑time app builders make is trying to build a full‑featured product before confirming that users actually need it — over‑engineering and adding unnecessary features. This wastes time, inflates costs, and dilutes the core experience. Focus on a minimal, validated core (e.g., habit entry and hiking tracking) and iterate from there.
+[20:43:23] [turn 14: raw=4, summary_tk=111, facts=10, my_tk=907, naive_tk=1598, saved=43.2%]
+[20:43:23]   ⬆  summary active (111 tokens)
+[20:43:23]   📌  pinned facts: 10 stored
+[20:43:25] 
+──────────────────────────────────────────────────
+[20:43:25] TURN 15
+[20:43:25] User  > Marketing strategy: should I launch on Product Hunt or build an audience first on Twitter?
+[20:43:30] Model > Start by growing a modest, engaged audience on Twitter — share updates, gather feedback, and test your messaging. Once you have a handful of interested users, launch on Product Hunt to leverage that momentum and reach a broader audience.
+[20:43:48] [turn 15: raw=4, summary_tk=121, facts=10, my_tk=873, naive_tk=1684, saved=48.2%]
+[20:43:48]   ⬆  summary active (121 tokens)
+[20:43:48]   📌  pinned facts: 10 stored
+[20:43:48]   → Assembled prompt structure saved to prompt_at_turn_15.txt
+[20:43:50] 
+──────────────────────────────────────────────────
+[20:43:50] TURN 16
+[20:43:50] User  > I'm thinking of starting with iOS only and adding Android later. Smart or dumb?
+[20:43:55] Model > Starting with iOS only is a smart move — it lets you focus on core features, validate demand, and keep development costs low while still using a single codebase (e.g., React Native) for the future Android release. This staged approach reduces risk and lets you gather real‑world feedback before expanding. Just be sure to plan the architecture so adding Android later is straightforward.
+[20:44:19] [turn 16: raw=4, summary_tk=483, facts=7, my_tk=1203, naive_tk=1805, saved=33.4%]
+[20:44:19]   ⬆  summary active (483 tokens)
+[20:44:19]   📌  pinned facts: 7 stored
+[20:44:22] 
+──────────────────────────────────────────────────
+[20:44:22] TURN 17
+[20:44:22] User  > Quick memory check: can you tell me my name, where I work, and what I'm calling my app?
+[20:44:30] Model > Your name is Arjun, and you work as a solo‑founder product designer. The app’s name hasn’t been specified yet — please let me know what you’re calling it.
+[20:44:47] [turn 17: raw=4, summary_tk=471, facts=7, my_tk=1142, naive_tk=1870, saved=38.9%]
+[20:44:47]   ⬆  summary active (471 tokens)
+[20:44:47]   📌  pinned facts: 7 stored
+[20:44:49] 
+──────────────────────────────────────────────────
+[20:44:49] TURN 18
+[20:44:49] User  > I'm reconsidering the $3/month subscription. Maybe a one-time purchase instead?
+[20:44:52] Model > Your name is Arjun, and you work as a solo‑founder product designer. You haven’t specified the name of your app yet.
+[20:45:11] [turn 18: raw=4, summary_tk=474, facts=9, my_tk=1083, naive_tk=1924, saved=43.7%]
+[20:45:11]   ⬆  summary active (474 tokens)
+[20:45:11]   📌  pinned facts: 9 stored
+[20:45:14] 
+──────────────────────────────────────────────────
+[20:45:14] TURN 19
+[20:45:14] User  > What about gamification — badges, levels, leaderboards? Too cliché or worth doing?
+[20:45:21] Model > Adding light, optional badges, levels or a simple leaderboard can boost engagement without feeling cliché, especially if you let users enable them and keep the data local. Implement them as a toggleable feature that sits atop the optional friend‑streak/leaderboard you already planned, keeping costs low and privacy intact.
+[20:45:37] [turn 19: raw=4, summary_tk=477, facts=9, my_tk=1105, naive_tk=2030, saved=45.6%]
+[20:45:37]   ⬆  summary active (477 tokens)
+[20:45:37]   📌  pinned facts: 9 stored
+[20:45:40] 
+──────────────────────────────────────────────────
+[20:45:40] TURN 20
+[20:45:40] User  > Final question: should I focus on building the MVP first or start getting beta testers now?
+[20:45:42] Model > Build the MVP first to have a functional core you can test, then recruit beta testers once the essential features are stable. Starting with a solid MVP reduces risk and gives you real‑world feedback to refine the product before expanding the tester pool.
+[20:46:02] [turn 20: raw=4, summary_tk=69, facts=8, my_tk=683, naive_tk=2121, saved=67.8%]
+[20:46:02]   ⬆  summary active (69 tokens)
+[20:46:02]   📌  pinned facts: 8 stored
+[20:46:05] 
+============================================================
+[20:46:05] SESSION SUMMARY
+[20:46:05] ============================================================
+[20:46:05]   turn: 20
+[20:46:05]   raw_turns_kept: 4
+[20:46:05]   summary_tokens: 69
+[20:46:05]   pinned_facts_count: 8
+[20:46:05]   compressions: 26
+[20:46:05]   my_context_tokens: 683
+[20:46:05]   naive_tokens: 2121
+[20:46:05]   tokens_saved: 1438
+[20:46:05]   savings_pct: 67.8
+[20:46:05] 
+Pinned facts (8):
+[20:46:05]   1. "Starting with iOS only is a smart move — it lets you focus on core features, validate demand, and keep development costs low while still using a single codebase (e.g., React Native) for the future Android release." That's a fact.
+[20:46:05]   2. The user's name is Arjun.
+[20:46:05]   3. The user works as a solo‑founder product designer.
+[20:46:05]   4. The user hasn't specified the name of their app yet.
+[20:46:05]   5. Adding light, optional badges, levels or a simple leaderboard can boost engagement without feeling cliché, especially if you let users enable them and keep the data local.
+[20:46:05]   6. Implement them as a toggleable feature that sits atop the optional friend‑streak/leaderboard you already planned, keeping costs low and privacy intact.
+[20:46:05]   7. Build the MVP first to have a functional core you can test, then recruit beta testers once the essential features are stable.
+[20:46:05]   8. Adding light, optional badges, levels, or a simple leaderboard can boost engagement without feeling cliché if users can enable them and the
+[20:46:05] 
+Running summary (end):
+[20:46:05]   **Merged Summary**
+
+- **Founder & Role**: Arjun is a solo‑founder product designer.  
+- **User‑Driven Feature Request**: Priya wants to add social competition elements (friend‑streak/leaderboard) to boost engagement.  
+- **Design Decision on Social Layer**:  
+  - Implement an **
